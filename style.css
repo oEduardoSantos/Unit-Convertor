@@ -1,0 +1,51 @@
+.content_container{
+  text-align: center;
+  display: none;
+  border: 1px solid #ccc;
+  border-top:  none;
+}
+
+.h_links{
+  overflow: hidden;
+  border: 1px solid #ccc;
+  background-color: #f1f1f1;
+}
+
+.h_links button{    
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+}
+
+.h_links button:hover{
+  background-color: #ddd;
+}
+
+.h_links button.active{
+  background-color: #ccc;
+}
+
+.link_button{
+    cursor: crosshair;
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+

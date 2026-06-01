@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Unit Converter</title>
+    </head>
+    <body>
+
+        <h4>Other converters:</h4>
+        <div class="h_links">
+            <button class="link_button" onclick="button_links(event, 'length')" id="default_item">length</button>
+            <button class="link_button" onclick="button_links(event, 'weight')">Weight</button>    
+            <button class="link_button" onclick="button_links(event, 'temperature')">Temperature</button>
+        </div>
+
+        <div class="content_container" id="length">
+        <h1>Unit Converter</h1>
+        
+            <p>Enter the length to convert:</p>
+            <input type="number" id="input_length" name="length"  autocomplete="off" min="0">
+            <small id="unit_error"></small>
+            <P>Unit to convert From:</P>
+
+            <input type="radio" id="milimiter" name="length_convert_from" value="milimiter" checked>
+            <label for="milimiter">milimiter</label>
+
+            <input type="radio" id="centimeter" name="length_convert_from" value="centimeter">
+            <label for="centimeter">centimeter</label>
+
+            <input type="radio" id="meter" name="length_convert_from" value="meter">
+            <label for="meter">meter</label>
+
+            <input type="radio" id="kilometer" name="length_convert_from" value="kilometer">
+            <label for="kilometer">kilometer</label>
+
+            <input type="radio" id="inch" name="length_convert_from" value="inch">
+            <label for="inch">inch</label>
+
+            <input type="radio" id="foot" name="length_convert_from" value="foot">
+            <label for="foot">foot</label>
+
+            <input type="radio" id="yard" name="length_convert_from" value="yard">
+            <label for="yard">yard</label>
+
+            <input type="radio" id="mile" name="length_convert_from" value="mile">
+            <label for="mile">mile</label>
+
+            <p>Unit to convert to:</p>
+            <input type="radio" id="milimiter" name="length_convert_to" value="milimiter" checked>
+            <label for="milimiter">milimiter</label>
+
+            <input type="radio" id="centimeter" name="length_convert_to" value="centimeter">
+            <label for="centimeter">centimeter</label>
+
+            <input type="radio" id="meter" name="length_convert_to" value="meter">
+            <label for="meter">meter</label>
+
+            <input type="radio" id="kilometer" name="length_convert_to" value="kilometer">
+            <label for="kilometer">kilometer</label>
+
+            <input type="radio" id="inch" name="length_convert_to" value="inch">
+            <label for="inch">inch</label>
+
+            <input type="radio" id="foot" name="length_convert_to" value="foot">
+            <label for="foot">foot</label>
+
+            <input type="radio" id="yard" name="length_convert_to" value="yard">
+            <label for="yard">yard</label>
+
+            <input type="radio" id="mile" name="length_convert_to" value="mile">
+            <label for="mile">mile</label>
+            <br>
+            <br>
+            <button type="submit" style="font-size: 16px;" onclick="convert_button('length')">Convert</button>
+            <br>
+            <br>
+            <p id="result_length" style="display: none;"></p>
+            <h3>History</h3>
+            <table id="history_length">
+                <tr>
+                <th>Converted from</th>
+                <th>Converted to</th>
+                <th>Result</th>
+                </tr>
+
+            </table>
+    </div>
+
+    <div class="content_container" id="weight">
+    <h1>Unit Converter</h1>
+        
+            <p>Enter the weight to convert:</p>
+            <input type="number" id="input_weight" name="weight" autocomplete="off" min="0">
+            <small id="unit_error"></small>
+            <P>Unit to convert From:</P>
+
+            <input type="radio" id="miligram" name="weight_convert_from" value="miligram" checked>
+            <label for="milimiter">miligram</label>
+
+            <input type="radio" id="gram" name="weight_convert_from" value="gram">
+            <label for="gram">gram</label>
+
+            <input type="radio" id="kilogram" name="weight_convert_from" value="kilogram">
+            <label for="kilogram">kilogram</label>
+
+            <input type="radio" id="ounce" name="weight_convert_from" value="ounce">
+            <label for="ounce">ounce</label>
+
+            <input type="radio" id="pound" name="weight_convert_from" value="pound">
+            <label for="pound">pound</label>
+
+            <p>Unit to convert to:</p>
+            <input type="radio" id="miligram" name="weight_convert_to" value="miligram" checked>
+            <label for="miligram">miligram</label>
+
+            <input type="radio" id="gram" name="weight_convert_to" value="gram">
+            <label for="gram">gram</label>
+
+            <input type="radio" id="kilogram" name="weight_convert_to" value="kilogram">
+            <label for="kilogram">kilogram</label>
+
+            <input type="radio" iounce="ounce" name="weight_convert_to" value="ounce">
+            <label for="ounce">ounce</label>
+
+            <input type="radio" id="pound" name="weight_convert_to" value="pound">
+            <label for="pound">pound</label>
+
+            <br>
+            <br>
+            <button type="submit" style="font-size: 16px;" onclick="convert_button('weight')">Convert</button>
+            <br>
+            <br>
+            <p id="result_weight" style="display: none;"></p>
+
+            <h3>History</h3>
+            <table id="history_weight">
+                <tr>
+                <th>Converted from</th>
+                <th>Converted to</th>
+                <th>Result</th>
+                </tr>
+
+            </table>
+    </div>
+
+    
+    <div class="content_container" id="temperature">
+    <h1>Unit Converter</h1>
+        
+            <p>Enter the temperature to convert:</p>
+            <input type="number" id="input_temperature" name="temperature"  autocomplete="off" min="0">
+            <small id="unit_error"></small>
+            <P>Unit to convert From:</P>
+
+            <input type="radio" id="celsius" name="temperature_convert_from" value="celsius" checked>
+            <label for="celsius">celsius</label>
+
+            <input type="radio" id="fahrenheit" name="temperature_convert_from" value="fahrenheit">
+            <label for="fahrenheit">fahrenheit</label>
+
+            <input type="radio" id="kelvin" name="temperature_convert_from" value="kelvin">
+            <label for="kelvin">kelvin</label>
+
+            <p>Unit to convert to:</p>
+            <input type="radio" id="celsius" name="temperature_convert_to" value="celsius" checked>
+            <label for="celsius">celsius</label>
+
+            <input type="radio" id="fahrenheit" name="temperature_convert_to" value="fahrenheit">
+            <label for="fahrenheit">fahrenheit</label>
+
+            <input type="radio" id="kelvin" name="temperature_convert_to" value="kelvin">
+            <label for="kelvin">kelvin</label>
+
+            <br>
+            <br>
+            <button type="submit" style="font-size: 16px;" onclick="convert_button('temperature')">Convert</button>
+            <br>
+            <br>
+            <p id="result_temperature" style="display: none;"></p>
+            <h3>History</h3>
+            <table id="history_temperature">
+                <tr>
+                <th>Converted from</th>
+                <th>Converted to</th>
+                <th>Result</th>
+                </tr>
+
+            </table>
+    </div>
+    <hr>
+    </body>
+    <script src="script.js"></script>
+</html>
